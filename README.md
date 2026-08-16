@@ -1,6 +1,7 @@
 # Codeprint 🛡️
 > **Originality & Comprehension Auditor for AI-Assisted Hackathons**  
-> *Developed for HackFusion 2026 — Department of CSE, Chennai Institute of Technology*
+> *Developed for HackFusion 2026 — Department of CSE, Chennai Institute of Technology*  
+> **Repository:** [A-Akhilesh-cpu/CodePrint-Originality-Comprehension-Auditor-for-AI-Assisted-Hackathons-HackFusion-2026](https://github.com/A-Akhilesh-cpu/CodePrint-Originality-Comprehension-Auditor-for-AI-Assisted-Hackathons-HackFusion-2026)
 
 ---
 
@@ -28,7 +29,7 @@ HackFusion's official rulebook permits AI coding tools like ChatGPT, Claude, Cur
 ## 🏗️ System Architecture
 
 ```
-HackFusion_CIT/
+CodePrint/
 ├── backend/                  # Node.js + Express REST API
 │   ├── data/demoFixtures.js  # Pre-loaded hackathon scenarios (Clean, Dump, Out-of-Window)
 │   ├── routes/auditRoutes.js # API endpoints (/api/audit, /api/comprehension/verify)
@@ -41,22 +42,21 @@ HackFusion_CIT/
 ├── frontend/                 # Vite + React + TailwindCSS Judge Dashboard
 │   ├── src/
 │   │   ├── components/
-│   │   │   ├── Navbar.jsx               # Brand, demo switchers & presentation notes
+│   │   │   ├── Navbar.jsx               # Brand, demo switchers & header controls
 │   │   │   ├── AuditInputForm.jsx       # Public GitHub repo URL + Event Window picker
 │   │   │   ├── ScoreCard.jsx            # Radial 0-100 score gauge & verdict badges
 │   │   │   ├── TimelineVisualizer.jsx   # Chart.js commit timeline & diff volume chart
 │   │   │   ├── AnomalyEvidenceList.jsx  # Categorized severity findings & commit trail
 │   │   │   ├── ComprehensionQuizModal.jsx # Live code comprehension test modal
-│   │   │   ├── ReportExportModal.jsx    # Printable judge sheet & JSON export
-│   │   │   └── DeliveryNotesModal.jsx   # Pitch deck notes & rulebook citations
+│   │   │   └── ReportExportModal.jsx    # Printable judge sheet & JSON export
 │   │   ├── App.jsx                      # Main application orchestrator
 │   │   └── index.css                    # Cyber dark-mode theme styles
 │   └── package.json
 │
-├── Codeprint_PRD_MVP_MRD.md  # Detailed Product & Market Requirements Document
-├── Codeprint_Round1_Deck_Text.md # Slide-by-slide copy for Round 1 PPT submission
+├── Codeprint_PRD_MVP_MRD.md          # Market & Product Requirements Document
 ├── Syntax Error(s)_HackFusionPPT.pdf # Exported presentation deck
-└── package.json              # Monorepo developer scripts
+├── codeprint_system_architecture.png # System architecture diagram
+└── package.json                      # Monorepo developer scripts
 ```
 
 ---

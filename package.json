@@ -1,12 +1,25 @@
 {
-  "name": "hackfusion-codeprint",
+  "name": "codeprint-hackfusion-2026",
   "version": "1.0.0",
   "description": "Codeprint - Originality & Comprehension Auditor for AI-Assisted Hackathons (HackFusion 2026)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/A-Akhilesh-cpu/CodePrint-Originality-Comprehension-Auditor-for-AI-Assisted-Hackathons-HackFusion-2026.git"
+  },
   "scripts": {
+    "start:backend": "cd backend && npm start",
     "dev:backend": "cd backend && node --watch server.js",
     "dev:frontend": "cd frontend && npm run dev",
     "build": "cd frontend && npm run build",
     "install:all": "cd backend && npm install && cd ../frontend && npm install"
   },
-  "keywords": ["hackathon", "git-forensics", "comprehension", "code-audit", "hackfusion"]
+  "keywords": [
+    "hackathon",
+    "git-forensics",
+    "comprehension",
+    "code-audit",
+    "hackfusion",
+    "chennai-institute-of-technology"
+  ],
+  "author": "Syntax Error(s)"
 }
